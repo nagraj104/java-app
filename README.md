@@ -7,6 +7,7 @@ This is a Spring Boot web application that displays "Krishna Devops Training" on
 - Java 17
 - Maven 3.6+
 - Clear
+- again clear
 
 ## Running the Application
 
